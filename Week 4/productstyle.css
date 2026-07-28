@@ -1,0 +1,114 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: bisque;
+    
+}
+.container{
+    display: flex;
+    flex-direction:row;
+    justify-content: space-around;
+    min-height: 100hv;
+    text-align: center;
+    background: rgba(60, 45, 34, 0.252);
+    align-items: center;
+    
+}
+.card1{
+    border: 2px solid black;
+    background: rgb(150, 67, 121);
+    margin: 10px 15px;
+    border-radius: 10px;
+    padding: 15px 10px;
+    width: 300px;
+    
+}
+.card1 img{
+    width: 200px;
+    border-radius: 10px;
+}
+.card1 h3{
+    font-style: italic;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+.card1 p{
+    padding-bottom: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.card1 button{
+    background: plum;
+    color: black;
+    border-radius: 10px;
+    padding: 10px;
+}
+.card1 button:hover{
+    background: purple;
+    cursor: pointer;
+}
+.card2{
+    border: 2px solid black;
+    background: rgb(150, 67, 121);
+    margin: 10px 15px;
+    border-radius: 10px;
+    padding: 15px 10px;
+    width: 300px;
+}
+.card2 img{
+    width: 200px;
+    border-radius: 10px;
+    margin: 15px;
+}
+.card2 h3{
+    font-style: italic;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+.card2 p{
+    padding-bottom: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.card2 button{
+    background: rgb(206, 152, 215);
+    border-radius: 10px;
+    padding: 10px;
+}
+.card2 button:hover{
+    background: plum;
+    cursor: pointer;
+}
+.card3{
+    border: 2px solid black;
+    background: rgb(150, 67, 121);
+    margin: 10px 15px;
+    border-radius: 10px;
+    padding: 15px 10px;
+    width: 300px;  
+}
+.card3 img{
+    width: 200px;
+    border-radius: 10px;
+    margin: 15px;
+}
+.card3 h3{
+    font-style: italic;
+    font-size: 20px;
+}
+.card3 p{
+    padding-bottom: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.card3 button{
+    background:rgb(210, 149, 195) ;
+    padding: 10px;
+    border-radius: 10px;
+}
+.card3 button:hover{
+    background: yellowgreen;
+    cursor: pointer;
+}

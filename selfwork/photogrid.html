@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>photo grid</title>
+</head>
+<style>
+    .container{
+        display: grid;
+        grid-template-columns:repeat(3, 1fr);
+        background-color: rgb(194, 28, 164);
+        gap: 15px;
+        border-radius: 10px;
+        padding: 10px;
+        align-items: center;
+    }
+    .photo-exclusive{
+        grid-column: span 2;
+        
+    }
+    .photo{
+        border-radius:15px;
+        border: 2px solid orangered;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="photo"><img src="image 3.jpeg" alt="photo" width="200" height="100"></div>
+        <div class="photo-exclusive"><img src="my image 1.jpeg" alt="photo" width="200" height="60"></div>
+        <div class="photo"><img src="image 4.jpeg" alt="photo" width="200" height="100"></div>
+    </div>
+</body>
+</html>

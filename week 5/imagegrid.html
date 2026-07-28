@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>photo grid</title>
+</head>
+<style>
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        background-color: blueviolet;
+    }
+    .photo-exclusive{
+        grid-column: span 2;
+
+    }
+    .photo{
+        border: 1px solid rgb(241, 146, 246);
+    }
+
+</style>
+<body>
+  <div class="container">
+    <div class="photo">photo1</div>
+    <div class="photo-exclusive">photo2</div>
+    <div class="photo">photo3</div>
+  </div>  
+</body>
+</html>

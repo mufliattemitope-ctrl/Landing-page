@@ -1,0 +1,16 @@
+/* element by tag */  
+h1{
+    color: blue; 
+    font-size: 30px;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* styling by class */
+.intro{
+    color: #a81616;
+    font-size: 20px;
+    font-style: italic;
+}
+/* styling by id */
+#about{
+    color: rgb(14, 14, 192);
+}

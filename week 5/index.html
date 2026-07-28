@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive landing page</title>
+</head>
+<style>
+    :root{
+        --primary-color:#fb038f;
+        --secondary-color:#322828;
+        --text-color:#fdfeff;
+    }
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        
+    }
+    header{
+        background: var(--primary-color);
+        color: var(--texr-color);
+        padding: 1rem;
+        text-align: center;
+        justify-content: space-between;
+        display: flex;
+    }
+    .logo{
+      font-style: italic;  
+        
+    }
+    .navbar{
+      justify-content: space-around; 
+       
+    }
+    .nav-link{
+        text-decoration: none;
+        text-transform: capitalize;
+        margin: 5px 0;
+        padding: 1rem;
+    }
+    .nav-link:hover{
+        background:var(--text-color);
+        cursor: pointer;
+    }
+    
+    .hero{
+        height: 50vh;
+        background:var(--secondary-color);
+        color: var(--text-color);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    h2{
+        padding: 1rem;
+    }
+    button{
+        background: var(--primary-color);
+        padding: 1rem;
+        border-style: none;
+        border-radius: 7px;
+    }
+    button:hover{
+        background: var(--text-color);
+        cursor: pointer;
+    }
+    .cards{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        
+    }
+    .card{
+        background: #98577d;
+        padding: 2rem;
+        color: #fdfeff;
+        text-align: center;
+        text-transform: capitalize;
+        border-radius: 1rem;
+    }
+    footer{
+        background: var(--primary-color);
+        padding: 1rem;
+        margin-top: 10px;
+        text-align: center;
+    }
+    /* for table */
+    @media (min-width:600px) {
+        /*header  */
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+        /* logo */
+        .logo{
+            text-align: left;
+        }
+        /* navbar */
+        .navbar{
+            flex-direction:column ;
+            margin-top: 0;
+            gap: 10px;
+        }
+        /* navlink */
+        .nav-link{
+            margin-left: 20px;
+        }
+        
+        /* cards */
+        .cards{
+            grid-template-columns:repeat(2, 1fr);
+        }
+    }
+    @media (min-width:900px) {
+        /*cards  */
+        .card{
+            grid-template-columns:repeat(3, 1fr);
+        }
+    }
+    
+    
+
+</style>
+<body>
+    <header>
+        <h2 class="logo">Leeha Empire</h2>
+        <nav class="navbar">
+            <a class="nav-link" href="#">home</a>
+            <a class="nav-link" href="#">service</a>
+            <a class="nav-link" href="#">about</a>
+            <a class="nav-link" href="#">addres</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Home of fashion</h2>
+        <button>Shop here</button>
+    </section>
+    <section class="cards">
+        <div class="card">dress collection</div>
+        <div class="card">accessories collection</div>
+        <div class="card">shoes collection</div>
+    </section>
+    <footer>
+        <p>&copy;Leeha Empire 2026</p>
+    </footer>
+</body>
+</html>

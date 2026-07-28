@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page layout</title>
+</head>
+<style>
+   .layout{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+   } 
+   .inside{
+    display: flex;
+    flex: 1;
+   }
+   main{
+    flex: 3;
+    padding: 20px;
+    background: peachpuff;
+    color: brown;
+   }
+   aside{
+    width: 250px;
+    padding: 20px;
+    background: rgb(176, 37, 37);
+    text-align: center;
+    color: blanchedalmond;
+   }
+   header,footer{
+    padding: 20px;
+    background: cornflowerblue;
+    text-align: center;
+    color: blue;
+   }
+</style>
+<body>
+    <div class="layout">
+        <header>header</header>
+        <div class="inside">
+            <main>Content Box</main>
+            <aside>Side bar</aside>
+        </div>
+        <footer>footer</footer>
+    </div>
+</body>
+</html>
